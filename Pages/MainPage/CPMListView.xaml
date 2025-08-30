@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Name="CPMListViewUILocation"
+    x:Class="CampPasswordManagerEnterprise.Pages.MainPage.CPMListView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:CampPasswordManagerEnterprise.Pages.MainPage"
+    xmlns:localmodel="using:CroftTeamsWinUITemplate.Models"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="Transparent"
+    Visibility="Collapsed">
+
+
+
+
+
+
+    <Page.Resources>
+        <ImageBrush x:Key="ListViewBackgroundBrush" ImageSource="ms-appx:///Assets/Background/CampingBG0.png"
+                    Stretch="UniformToFill" 
+                    Opacity="0.4"/>
+        <local:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+
+        <SolidColorBrush x:Key="PressedAppBarButtonBackgroundBrush" Color="#FF2B2B2B" />
+        <SolidColorBrush x:Key="PressedAppBarButtonForegroundBrush" Color="White" />
+        <SolidColorBrush x:Key="PressedAppBarButtonBorderBrush" Color="#FF1E1E1E" />
+
+        <Style x:Key="AlwaysPressedAppBarButtonStyle" TargetType="AppBarButton">
+            <Setter Property="Foreground" Value="{StaticResource PressedAppBarButtonForegroundBrush}" />
+            <Setter Property="Background" Value="{StaticResource PressedAppBarButtonBackgroundBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource PressedAppBarButtonBorderBrush}" />
+            <Setter Property="IsEnabled" Value="False" />
+        </Style>
+
+    </Page.Resources>
+
+    <Grid Background="Transparent" >
+
+        <Grid.RowDefinitions>
+            <RowDefinition x:Name="Row0Location" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition x:Name="ColumnDefinitionLocation" />
+        </Grid.ColumnDefinitions>
+
+
+
+
+        <Border 
+            x:Name="ListViewBorderLocation"
+            Background="Black"
+            BorderBrush="Black"
+            Margin="20,0,0,0"
+            BorderThickness="9,6,1,0"
+            CornerRadius="12"
+            Grid.Row="0"
+            Grid.Column="0"
+            HorizontalAlignment="Left"
+                >
+            <Grid >
+                <Rectangle  Fill="Black"  />
+                <Rectangle  x:Name="CPMListviewBackgroundLocation0"   Fill="{StaticResource ListViewBackgroundBrush}" Opacity="1"  />
+
+
+
+                <ListView x:Name="ListViewPaggingFavoriteandAllPoppulation" Tapped="TappedOnListItem" RightTapped="ListViewRightClick" Grid.Column="0" Grid.Row="1" Visibility="Collapsed">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Margin="0,1,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+
+                                <StackPanel Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Left" >
+                                    <Image Source="{Binding Logo}" Width="65" Height="75"/>
+                                    <TextBlock Text="{Binding ProviderName}" Margin="24" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{Binding AccountName}" Margin="10" VerticalAlignment="Center"/>
+                                </StackPanel>
+
+                                <SymbolIcon Grid.Column="1"
+                            Foreground="DarkOrange"
+                            Symbol="{Binding SpecialKeySymbol}"
+                            Visibility="{Binding SpecialKeyIndicator, Converter={StaticResource BooleanToVisibilityConverter}}" Margin="-100,0,0,0"/>
+
+                                <ToggleButton Grid.Column="1" x:Name="FavoriteButton" IsChecked="{Binding FavoriteIndicator, Mode=TwoWay}" Click="FavoriteToggledButtonClicked">
+                                    <SymbolIcon Symbol="Favorite" />
+                                </ToggleButton>
+
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+
+
+
+
+                <ListView x:Name="ListViewPaggingCalledDeletionPoppulation" RightTapped="ListViewRightClick" Grid.Column="0" Grid.Row="1" Background="{StaticResource ListViewBackgroundBrush}" Visibility="Collapsed">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+
+                                <StackPanel Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Left">
+                                    <TextBlock Text="{Binding ProviderName}" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{Binding AccountName}" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+
+                                <Button Content="Recover" Grid.Column="1" Margin="-80,0,0,0" Click="Click_Recover_Records"/>
+
+                                <Button Content="Permanently delete" Grid.Column="1" Click="Click_Permanently_delete_Records" />
+
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+
+
+
+                
+                
+                
+            </Grid>
+        </Border>
+    </Grid>
+
+
+
+
+
+
+
+</Page>

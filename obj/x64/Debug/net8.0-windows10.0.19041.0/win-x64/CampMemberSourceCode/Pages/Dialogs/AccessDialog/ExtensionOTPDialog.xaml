@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ContentDialog
+    x:Class="CroftTeamsWinUITemplate.Pages.Dialogs.AccessDialog.ExtensionOTPDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:CroftTeamsWinUITemplate.Pages.Dialogs.AccessDialog"
+    xmlns:localmodel="using:CroftTeamsWinUITemplate.Models"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid MinWidth="500" MinHeight="120">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal">
+            <TextBlock Text="Status :"/>
+            <TextBlock x:ConnectionId='17' x:Name="statuslocation" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="0,7,0,0">
+            <TextBlock x:ConnectionId='16' x:Name="countdownlocation" />
+        </StackPanel>
+
+        <StackPanel x:ConnectionId='2' Grid.Row="2" Margin="0,14,0,0" x:Name="otpFormLocation" Height="100" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed">
+            <TextBox x:ConnectionId='10' x:Name="OtpBox0" MaxLength="1" Width="40" Height="40" FontSize="20" HorizontalAlignment="Center" Margin="5"                                  />
+            <TextBox x:ConnectionId='11' x:Name="OtpBox1" MaxLength="1" Width="40" Height="40" FontSize="20" HorizontalAlignment="Center" Margin="5"                                  />
+            <TextBox x:ConnectionId='12' x:Name="OtpBox2" MaxLength="1" Width="40" Height="40" FontSize="20" HorizontalAlignment="Center" Margin="5"                                  />
+            <TextBox x:ConnectionId='13' x:Name="OtpBox3" MaxLength="1" Width="40" Height="40" FontSize="20" HorizontalAlignment="Center" Margin="5"                                  />
+            <TextBox x:ConnectionId='14' x:Name="OtpBox4" MaxLength="1" Width="40" Height="40" FontSize="20" HorizontalAlignment="Center" Margin="5"                                  />
+            <TextBox x:ConnectionId='15' x:Name="OtpBox5" MaxLength="1" Width="40" Height="40" FontSize="20" HorizontalAlignment="Center" Margin="5"                                  />
+        </StackPanel>
+
+
+        <ListView x:ConnectionId='3' x:Name="AvailableAccountListView" Grid.Row="2" Visibility="Collapsed">
+            <ListView.ItemTemplate>
+                <DataTemplate                                                                        > 
+                    <Grid x:ConnectionId='5' Margin="0,1,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Left">
+                            <!-- Use x:Name to assign a name to the TextBlock -->
+                            <Image x:ConnectionId='6'                        Width="65" Height="75"/>
+                            <TextBlock x:ConnectionId='7'                              Margin="24" VerticalAlignment="Center"/>
+                            <TextBlock x:ConnectionId='8'                             Margin="10" VerticalAlignment="Center"/>
+
+                            <Button x:ConnectionId='9' Margin="10" Content="Login"                                     />
+                        </StackPanel>
+
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+
+
+    </Grid>
+</ContentDialog>
+

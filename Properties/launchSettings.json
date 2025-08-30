@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CampPasswordManagerEnterprise (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "CampPasswordManagerEnterprise (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

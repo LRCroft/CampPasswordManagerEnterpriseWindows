@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Page x:ConnectionId='1'
+        x:Name="CampUpdateBoard"
+    x:Class="CampPasswordManagerEnterprise.Pages.MainPage.CampUpdatesBoard"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:CampPasswordManagerEnterprise.Pages.MainPage"
+    xmlns:local1="using:CampPasswordManagerEnterprise.Pages.SubPages"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        Background="Transparent"
+    Visibility="Collapsed"
+    mc:Ignorable="d">
+
+    <Page.Resources>
+        <ImageBrush x:Key="BackgroundImagePathLocation" ImageSource="ms-appx:///Assets/Background/LandscapeCBG_002.png"
+         Stretch="UniformToFill" 
+         Opacity="0.58"/>
+    </Page.Resources>
+
+
+
+
+    <Border x:ConnectionId='2' x:Name="CampUpdateBoardLocation"  Margin="40,15,0,0" BorderBrush="Black" BorderThickness="9,6,0,2" CornerRadius="12, 40, 0, 12">
+        <ScrollViewer x:ConnectionId='3' x:Name="ScrollLocation"  >
+            <Grid>
+
+                <Rectangle  Fill="Black"   />
+                <Rectangle x:ConnectionId='4' x:Name="CampStoreBackgroundLocation"  Fill="{StaticResource BackgroundImagePathLocation}"  Opacity="0.7"  />
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Foreground elements on top of the background layer -->
+                    <TextBlock x:ConnectionId='5' Grid.Row="0" x:Name="WelcomeTextBox0" Text="Camp Store" FontWeight="Bold" VerticalAlignment="Center" FontSize="24" Margin="34,10,0,20" Foreground="White"/>
+
+                    <!--<muxc:Border Grid.Row="2" CornerRadius="14"  HorizontalAlignment="Left" Margin="44,0,0,0" >
+                     <Image Source="ms-appx:///Assets/FIDOPasswordLess/FIDO.png" Width="500"  Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Left"  />
+             </muxc:Border>-->
+
+                    <TextBlock x:ConnectionId='6' Grid.Row="1" x:Name="WelcomeTextBox2" Text="Personal key for individual records" VerticalAlignment="Center" FontSize="24" Margin="34,0,0,20" Foreground="White"/>
+
+                    <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Left"  Margin="34,4,20,24">
+                        <local1:CampUpdatesTiles x:ConnectionId='7' x:Name="Tile1" Width="200"                                  Title="Your Title" Description="Your Description" Source="Your Source Content"/>
+                        <local1:CampUpdatesTiles x:ConnectionId='8' x:Name="Tile2" Width="200"                                  Title="Your Title" Description="Your Description" Source="Your Source Content"/>
+                        <local1:CampUpdatesTiles x:ConnectionId='9' x:Name="Tile3" Width="200"                                  Title="Your Title" Description="Your Description" Source="Your Source Content"/>
+                    </StackPanel>
+                </Grid>
+
+            </Grid>
+
+        </ScrollViewer>
+    </Border>
+    
+    
+    
+</Page>
+

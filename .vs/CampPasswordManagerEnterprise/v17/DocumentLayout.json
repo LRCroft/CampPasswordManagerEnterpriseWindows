@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CampMember\\CampPasswordManagerEnterprise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\services\\machines\\client_signalirmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\services\\machines\\client_signalirmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\mainpage\\cpmlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\mainpage\\cpmlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\services\\client_encryptandcompressedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\services\\client_encryptandcompressedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\pages\\subpages\\campmember_registration_user_info_page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\pages\\subpages\\campmember_registration_user_info_page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\pages\\subpages\\campmember_login_account_selection_page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\pages\\subpages\\campmember_login_account_selection_page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\pages\\subpages\\campmember_login_actual_page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\pages\\subpages\\campmember_login_actual_page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\mainpage\\passwordmanagementboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\mainpage\\passwordmanagementboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\models\\model_camppasswordmanagerenterprise_copypassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\models\\model_camppasswordmanagerenterprise_copypassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\models\\main_camppasswordmanagerenterprise_datamodel_fromclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\models\\main_camppasswordmanagerenterprise_datamodel_fromclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\titlebar1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\titlebar1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\titlebar0.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\titlebar0.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\titlebar1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\titlebar1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\campmembersourcecode\\services\\client_feedsmanipulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:campmembersourcecode\\services\\client_feedsmanipulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\mainpage\\cpmlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\mainpage\\cpmlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\splash_screen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:splash_screen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\mainpage\\campupdatesboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\mainpage\\campupdatesboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\splash_screen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:splash_screen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|c:\\campmember\\camppasswordmanagerenterprise\\pages\\titlebar0.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F1F86E3-5458-4429-8F65-D34BFF0E951D}|CampPasswordManagerEnterprise.csproj|solutionrelative:pages\\titlebar0.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client_SignalIRMachine.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Services\\Machines\\Client_SignalIRMachine.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Services\\Machines\\Client_SignalIRMachine.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Services\\Machines\\Client_SignalIRMachine.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Services\\Machines\\Client_SignalIRMachine.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAqwNEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:27:54.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CPMListView.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\CPMListView.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage\\CPMListView.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\CPMListView.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage\\CPMListView.xaml.cs",
+              "ViewState": "AgIAAKYCAAAAAAAAAAAowL8CAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T03:42:19.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CampMember_Login_Actual_page.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Actual_page.xaml.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Actual_page.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Actual_page.xaml.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Actual_page.xaml.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAqwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:27:50.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CampMember_Registration_User_Info_page.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Pages\\SubPages\\CampMember_Registration_User_Info_page.xaml.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Pages\\SubPages\\CampMember_Registration_User_Info_page.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Pages\\SubPages\\CampMember_Registration_User_Info_page.xaml.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Pages\\SubPages\\CampMember_Registration_User_Info_page.xaml.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAqwM4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:27:36.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Client_EncryptAndCompressedService.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Services\\Client_EncryptAndCompressedService.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Services\\Client_EncryptAndCompressedService.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Services\\Client_EncryptAndCompressedService.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Services\\Client_EncryptAndCompressedService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAqwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:27:59.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CampMember_Login_Account_Selection_page.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Account_Selection_page.xaml.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Account_Selection_page.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Account_Selection_page.xaml.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Pages\\SubPages\\CampMember_Login_Account_Selection_page.xaml.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAqwO8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:27:45.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PasswordManagementBoard.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\PasswordManagementBoard.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage\\PasswordManagementBoard.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\PasswordManagementBoard.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage\\PasswordManagementBoard.xaml.cs",
+              "ViewState": "AgIAAFMEAAAAAAAAAAASwHMEAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T06:51:52.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Model_CampPasswordManagerEnterprise_CopyPassword.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Models\\Model_CampPasswordManagerEnterprise_CopyPassword.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Models\\Model_CampPasswordManagerEnterprise_CopyPassword.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Models\\Model_CampPasswordManagerEnterprise_CopyPassword.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Models\\Model_CampPasswordManagerEnterprise_CopyPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T19:11:44.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Main_CampPasswordManagerEnterprise_DataModel_FromClient.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Models\\Main_CampPasswordManagerEnterprise_DataModel_FromClient.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Models\\Main_CampPasswordManagerEnterprise_DataModel_FromClient.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Models\\Main_CampPasswordManagerEnterprise_DataModel_FromClient.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Models\\Main_CampPasswordManagerEnterprise_DataModel_FromClient.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAASwC4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T19:29:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TitleBar0.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar0.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\TitleBar0.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar0.xaml.cs",
+              "RelativeToolTip": "Pages\\TitleBar0.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:26:27.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TitleBar1.xaml",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar1.xaml",
+              "RelativeDocumentMoniker": "Pages\\TitleBar1.xaml",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar1.xaml",
+              "RelativeToolTip": "Pages\\TitleBar1.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-22T15:04:52.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TitleBar1.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar1.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\TitleBar1.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar1.xaml.cs",
+              "RelativeToolTip": "Pages\\TitleBar1.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:37:41.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Client_FeedsmanipulationService.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Services\\Client_FeedsmanipulationService.cs",
+              "RelativeDocumentMoniker": "CampMemberSourceCode\\Services\\Client_FeedsmanipulationService.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\CampMemberSourceCode\\Services\\Client_FeedsmanipulationService.cs",
+              "RelativeToolTip": "CampMemberSourceCode\\Services\\Client_FeedsmanipulationService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAEwG0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:16:52.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CPMListView.xaml",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\CPMListView.xaml",
+              "RelativeDocumentMoniker": "Pages\\MainPage\\CPMListView.xaml",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\CPMListView.xaml",
+              "RelativeToolTip": "Pages\\MainPage\\CPMListView.xaml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAswGMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T04:51:07.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAFMDAAAAAAAAAAAEwGcDAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:24:53.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Splash_screen.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Splash_screen.xaml.cs",
+              "RelativeDocumentMoniker": "Splash_screen.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Splash_screen.xaml.cs",
+              "RelativeToolTip": "Splash_screen.xaml.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAHYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:20:03.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwHMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T03:55:05.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CampUpdatesBoard.xaml.cs",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\CampUpdatesBoard.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage\\CampUpdatesBoard.xaml.cs",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\MainPage\\CampUpdatesBoard.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage\\CampUpdatesBoard.xaml.cs",
+              "ViewState": "AgIAAAwDAAAAAAAAAAAlwCgDAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T03:42:14.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Splash_screen.xaml",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Splash_screen.xaml",
+              "RelativeDocumentMoniker": "Splash_screen.xaml",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Splash_screen.xaml",
+              "RelativeToolTip": "Splash_screen.xaml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAE4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-23T12:27:23.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TitleBar0.xaml",
+              "DocumentMoniker": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar0.xaml",
+              "RelativeDocumentMoniker": "Pages\\TitleBar0.xaml",
+              "ToolTip": "C:\\CampMember\\CampPasswordManagerEnterprise\\Pages\\TitleBar0.xaml",
+              "RelativeToolTip": "Pages\\TitleBar0.xaml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAIYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-20T03:35:01.891Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

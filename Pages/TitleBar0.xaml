@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Name="TitleBarLocation"
+    x:Class="CampPasswordManagerEnterprise.Pages.TitleBar0"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:CampPasswordManagerEnterprise.Pages"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="Black"
+    Visibility="Collapsed"
+    >
+
+    <Page.Resources>
+        <!-- Assuming the image is stored in the Assets folder and named backgroundImage.jpg -->
+        <ImageBrush x:Key="ListViewBackgroundBrush" ImageSource="ms-appx:///Assets/Background/CampingBG0.png"
+                    Stretch="UniformToFill" 
+                    Opacity="0.4"/>
+
+        <SolidColorBrush x:Key="PressedAppBarButtonBackgroundBrush" Color="#FF2B2B2B" />
+        <SolidColorBrush x:Key="PressedAppBarButtonForegroundBrush" Color="White" />
+        <SolidColorBrush x:Key="PressedAppBarButtonBorderBrush" Color="#FF1E1E1E" />
+
+
+        <Style x:Key="AlwaysPressedAppBarButtonStyle" TargetType="AppBarButton">
+            <Setter Property="Foreground" Value="{StaticResource PressedAppBarButtonForegroundBrush}" />
+            <Setter Property="Background" Value="{StaticResource PressedAppBarButtonBackgroundBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource PressedAppBarButtonBorderBrush}" />
+            <Setter Property="Opacity" Value="0.8"/>
+            <!-- Adjust opacity for pressed effect -->
+            <Setter Property="Padding" Value="8" />
+            <Setter Property="Margin" Value="2" />
+            <Setter Property="CornerRadius" Value="8.4" />
+            <!-- Rounded corner radius -->
+        </Style>
+
+    </Page.Resources>
+
+    <Grid x:Name="TopBar" Background="Black" >
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition  Width="Auto"  />
+            <ColumnDefinition  Width="Auto"  />
+            <ColumnDefinition  Width="Auto"  />
+            <ColumnDefinition  Width="Auto"  />
+            <ColumnDefinition  Width="*"   />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition />
+        </Grid.RowDefinitions>
+
+        <Rectangle Fill="Black"/>
+
+        <TextBlock Text="{x:Bind username , Mode=OneWay}" Foreground="LavenderBlush" FontSize="18" Margin="15,0,0,4" HorizontalAlignment="Left" VerticalAlignment="Center"  />
+        <HyperlinkButton x:Name="HyperLinkTextLocation"  Grid.Column="1" Click="ClickedOnHyperText" Margin="10,0,0,0" />
+
+
+
+        <Grid x:Name="LifetimeCardsHolderLocation" Grid.Column="2" Margin="18,0,0,0" HorizontalAlignment="Left" Visibility="Collapsed" Tapped="LifetimeCardsHolderLocation_Tapped">
+            <Border Background="Black" CornerRadius="10" Width="250" Height="30" Opacity="0.8" >
+                <Rectangle x:Name="LifeTimeBadgeLocation" />
+            </Border>
+            <TextBlock x:Name="LifeTimeTextLocation0" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="WhiteSmoke" Opacity="0.8" />
+        </Grid>
+
+
+
+        <StackPanel Grid.Column="3" Orientation="Horizontal" Margin="0,0,0,0">
+            <TextBlock x:Name="ServerStatusLocation" Text="" VerticalAlignment="Center" FontSize="10" Opacity="0.4"/>
+            <!--<Ellipse x:Name="ServerStatusIndicatorLocation" Margin="5,3,5,0" Width="10" Height="10" Fill="Gray"/>-->
+            <!--<AnimatedVisualPlayer x:Name="ServerStatusAnimationLocation" Width="115" Height="95" Margin="-110,3,5,0" AutoPlay="True" Stretch="Uniform"/>-->
+        </StackPanel>
+
+
+        <!--<StackPanel Grid.Column="3" Orientation="Horizontal" Margin="5,0,0,0">
+            <TextBlock x:Name="ExtensionStatusLocation" Text="Browser" VerticalAlignment="Center"/>
+            <Ellipse x:Name="ExtensionStatusIndicatorLocation" Margin="5,3,5,0" Width="10" Height="10" Fill="Gray"/>
+        </StackPanel>-->
+
+
+
+        <CommandBar x:Name="CommandBarLocation" Grid.Column="4" Background="Transparent" IsOpen="False" DefaultLabelPosition="Right" Opening="CommandBar_Opening" >
+
+
+
+
+
+            <!--<AppBarButton x:Name="HomeButtonReadyLocation" Label="Home" Click="HomeButton_Clicked" Visibility="Visible">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE80F;" />
+                        -->
+            <!-- Replace with the actual Unicode value of the desired icon -->
+            <!--
+                    </AppBarButton.Icon>
+                </AppBarButton>
+            <AppBarButton x:Name="HomeButtonPressedLocation" Label="Home" Click="HomeButton_Clicked" Style="{StaticResource AlwaysPressedAppBarButtonStyle}"  Visibility="Collapsed">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xEA8A;" />
+                        -->
+            <!-- Replace with the actual Unicode value of the desired icon -->
+            <!--
+                    </AppBarButton.Icon>
+                </AppBarButton>-->
+
+
+
+
+
+
+
+
+            <AppBarButton x:Name="KeyCheckerReadyLocation" Label="Keyname Checker" Click="KeyChecker_Clicked" Visibility="Visible">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xE8D7;" />
+                    <!-- Replace with the actual Unicode value of the desired icon -->
+                </AppBarButton.Icon>
+            </AppBarButton>
+
+
+
+
+
+
+
+
+
+            <AppBarButton x:Name="CampDashboardButtonReadyLocation" Label="Camp Store" Click="CampDashboard_Clicked" Visibility="Visible">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xF133;" />
+                </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton x:Name="CampDashboardButtonPressedLocation" Label="Camp Store" Style="{StaticResource AlwaysPressedAppBarButtonStyle}" Visibility="Collapsed">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xF133;" />
+                </AppBarButton.Icon>
+            </AppBarButton>
+
+
+
+
+            <!--<AppBarButton x:Name="BrowserExtensionReadyLocation" Label="Browser extension" Click="BrowserExtension_Clicked">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xEA86;" />
+                    -->
+            <!-- Replace with the actual Unicode value of the desired icon -->
+            <!--
+                </AppBarButton.Icon>
+            </AppBarButton>-->
+
+
+
+
+
+            <AppBarButton Label="Exist" Click="CPWExistApplication">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xF3B1;" />
+                    <!-- Replace with the actual Unicode value of the desired icon -->
+                </AppBarButton.Icon>
+            </AppBarButton>
+
+            <CommandBar.SecondaryCommands  >
+                <AppBarElementContainer x:Name="MyAppBarElementContainer"  Height="auto" Visibility="Visible" >
+                    <!--Height="0"-->
+
+                    <StackPanel x:Name="SecondaryCommandBarLocation" Background="DarkOrange" Padding="0,0,20,0" Height="Auto">
+
+
+                        <TextBlock Text="Experiences Settings" FontSize="22" FontWeight="Bold" Margin="17,14,0,4" MinWidth="250"/>
+
+
+
+
+
+                        <TextBlock Text="Authentication" FontSize="18" FontWeight="Bold" Margin="17,14,0,8"/>
+                        <Border Background="Black" CornerRadius="7" BorderThickness="1" Margin="20,0,10,9">
+                            <StackPanel Margin="20,-8,0,12" Orientation="Vertical" MinWidth="250" MinHeight="40">
+
+                                <TextBlock Text="Account selection on start" FontSize="16" FontWeight="Bold" Margin="0,20,0,0"/>
+                                <ToggleSwitch x:Name="ForceReAuthToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                            </StackPanel>
+                        </Border>
+
+                        <TextBlock Text="Key-object Verification" FontSize="18" FontWeight="Bold" Margin="17,14,0,8"/>
+                        <Border Background="Black" CornerRadius="7" BorderThickness="1" Margin="20,0,10,9">
+                            <StackPanel Margin="20,-8,0,12" Orientation="Vertical" MinWidth="250" MinHeight="40">
+
+                                <TextBlock Text="Receive key from email" FontSize="16" FontWeight="Bold" Margin="0,20,0,0"/>
+                                <ToggleSwitch x:Name="KeyAcessRequirementToggle" OffContent="Do not require" OnContent="Required key" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+
+                                <Slider
+                                    x:Name="SliderHourLocation"
+                                    AutomationProperties.Name="Session in hour"
+                                    Margin="0,10,0,0"
+                                    TickFrequency="1"
+                                    TickPlacement="Outside"
+                                    SnapsTo="StepValues"
+                                    Maximum="23"
+                                    Width="140"
+                                    HorizontalAlignment="Left"
+                                    Visibility="Collapsed"
+                                    />
+
+                                <Slider
+                                    x:Name="SliderMinuteLocation"
+                                    AutomationProperties.Name="Session time"
+                                    Margin="0,10,0,10"
+                                    TickFrequency="1"
+                                    TickPlacement="Outside"
+                                    SnapsTo="StepValues"
+                                    Maximum="59"
+                                    Width="227"
+                                    HorizontalAlignment="Left"
+                                    Visibility="Collapsed"
+                                    />
+
+                                <StackPanel Orientation="Horizontal">
+                                    <Button 
+                                    x:Name="ButtonUpdateSessionTimeLocation"
+                                    Background="DarkOrange"
+                                    Click="ButtonUpdateSessionTime_Click"
+                                    Width="100"
+                                    Content="Update" 
+                                    Visibility="Collapsed"/>
+
+                                    <TextBlock x:Name="CurrentSessionTimeInMinuteLocation" Margin="9,7,0,0" />
+                                </StackPanel>
+
+
+
+
+                            </StackPanel>
+                        </Border>
+
+
+                        <TextBlock Text="Pin Requirement" FontSize="18" FontWeight="Bold" Margin="17,14,0,8"/>
+                        <Border Background="Black" CornerRadius="7" BorderThickness="1" Margin="20,0,10,9">
+                            <StackPanel Margin="20,-8,0,12" Orientation="Vertical" MinWidth="250">
+
+
+
+                                <PasswordBox 
+                                    Height="59" Margin="0,29,0,0"
+                                                    x:Name="PasswordBox" 
+                                                    HorizontalAlignment="Left"
+                                                    Width="200" 
+                                                    PasswordRevealMode="Peek" 
+                                                    KeyUp="PinBoxConfirmationLocation_KeyUp"
+                                                    Header="PIN" 
+                                                    PlaceholderText="Assign PIN 6 digit here" 
+                                                    PasswordChar="Δ"/>
+
+                                <TextBlock 
+                                                    x:Name="SuggestionMessageTextBlock" 
+                                                    Foreground="AntiqueWhite" 
+                                                    Margin="0,10,0,0" 
+                                                    Visibility="Collapsed" 
+                                                    Text="PIN can be any of Unicode, 6 digits"/>
+
+                                <TextBlock 
+                                                    x:Name="PINSuggestToConfirmMessageTextBlock" 
+                                                    Foreground="Green" 
+                                                    Margin="0,10,0,0" 
+                                                    Visibility="Collapsed" 
+                                                    Text="Please Confirm to update"/>
+
+                                <TextBlock 
+                                                    x:Name="PINExceedLengthMessageTextBlock" 
+                                                    Foreground="Red" 
+                                                    Margin="0,10,0,0" 
+                                                    Visibility="Collapsed" 
+                                                    Text="PIN over 6 digit"/>
+
+                                <TextBlock 
+                                                    x:Name="MessageTextBlock" 
+                                                    Foreground="Red" 
+                                                    Margin="0,10,0,0" 
+                                                    Visibility="Collapsed" 
+                                                    Text="PIN must be exactly 6 digits."/>
+
+
+                                <Button  x:Name="UpdatePinButton"  Content="Update PIN" Click="UpdatePinClicked" Visibility="Collapsed" Width="100" Background="DarkOrange" Margin="0,14,0,0" />
+
+
+                                <TextBlock Text="PIN requirement on start" FontSize="16" FontWeight="Bold" Margin="0,20,0,0"/>
+                                <ToggleSwitch x:Name="ApplicationAccessPINToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Make Favorite Records" FontSize="16" FontWeight="Bold" Margin="0,20,0,0" />
+                                <ToggleSwitch x:Name="MakeFavoriteToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Create New Records" FontSize="16" FontWeight="Bold" />
+                                <ToggleSwitch x:Name="CreateRecordsToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Read Records" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="ReadRecordsToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Update Records" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="UpdateRecordsToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Copy Password" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="CopyPasswordToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Move Records to bin" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="MoveToBinToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Access to Recycle Bin" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="AccessRecycleBinToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Recover Records" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="RecoverRecordsToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+                                <TextBlock Text="Permanent Delete" FontSize="16" FontWeight="Bold"/>
+                                <ToggleSwitch x:Name="PermanentDeleteToggle" OffContent="Do not require" OnContent="Required" Toggled="ToggleSwitchinSettings_Toggled"/>
+
+
+
+                                <StackPanel Orientation="Horizontal">
+                                    <StackPanel Orientation="Vertical">
+                                        <TextBlock  Text="Last update"  HorizontalTextAlignment="Left" Margin="0,10,0,0" />
+                                        <TextBlock  x:Name="UpdateDateTextBlock"  HorizontalTextAlignment="Left" Margin="0,0,0,10" />
+                                    </StackPanel>
+                                </StackPanel>
+
+                                <StackPanel Orientation="Horizontal">
+                                    <StackPanel Orientation="Vertical">
+                                        <TextBlock  Text="Camp Member since"  HorizontalTextAlignment="Left"  />
+                                        <TextBlock  x:Name="CreateDateTextBlock"  HorizontalTextAlignment="Left" Margin="0,0,0,9" />
+                                    </StackPanel>
+                                    <Button Margin="40,0,0,0" Click="ClickedLogOut" Content="Logout"/>
+                                </StackPanel>
+
+
+                            </StackPanel>
+                        </Border>
+
+
+
+                    </StackPanel>
+                </AppBarElementContainer>
+            </CommandBar.SecondaryCommands>
+        </CommandBar>
+    </Grid>
+</Page>

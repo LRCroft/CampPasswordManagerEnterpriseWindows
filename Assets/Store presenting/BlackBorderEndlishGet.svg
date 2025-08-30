@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1080" height="1080" viewBox="0 0 1080 1080" xml:space="preserve">
+<desc>Created with Fabric.js 5.2.4</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 540 540)" id="4d0ef284-8003-42d3-8a18-0153ee0d8100"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; visibility: hidden;" vector-effect="non-scaling-stroke"  x="-540" y="-540" rx="0" ry="0" width="1080" height="1080" />
+</g>
+<g transform="matrix(1 0 0 1 540 540)" id="5dca7d7d-0810-4b7a-81fb-23c9f3a8cfcc"  >
+</g>
+<g transform="matrix(NaN NaN NaN NaN 0 0)"  >
+<g style=""   >
+</g>
+</g>
+<g transform="matrix(1.64 0 0 1.64 515.94 522.39)"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  x="-237" y="-93" rx="0" ry="0" width="474" height="186" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 515.94 522.39)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-240, -96)" d="M 6 6 L 474 6 L 474 186 L 6 186 L 6 6 z M 0 192 L 480 192 L 480 0 L 0 0 L 0 192 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 652.21 474.24)"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(242,80,34); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  x="-26.6" y="-26.6" rx="0" ry="0" width="53.2" height="53.2" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 748.52 474.24)"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(127,186,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  x="-26.6" y="-26.6" rx="0" ry="0" width="53.2" height="53.2" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 652.21 570.54)"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,164,239); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  x="-26.6" y="-26.6" rx="0" ry="0" width="53.2" height="53.2" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 748.52 570.54)"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,185,0); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  x="-26.6" y="-26.6" rx="0" ry="0" width="53.2" height="53.2" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 300.64 522.31)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-108.55, -95.95)" d="M 145.7 134.6 C 136.7 139.7 126.6 142.29999999999998 115.1 142.29999999999998 C 106.5 142.29999999999998 98.8 140.39999999999998 92.1 136.6 C 85.39999999999999 132.79999999999998 80.3 127.5 76.69999999999999 120.6 C 73.1 113.69999999999999 71.29999999999998 105.89999999999999 71.29999999999998 97.19999999999999 C 71.29999999999998 87.99999999999999 73.29999999999998 79.79999999999998 77.19999999999999 72.6 C 81.1 65.39999999999999 86.69999999999999 59.8 93.89999999999999 55.699999999999996 C 101.1 51.599999999999994 109.3 49.599999999999994 118.6 49.599999999999994 C 123.19999999999999 49.599999999999994 127.8 49.99999999999999 132.29999999999998 50.89999999999999 C 136.79999999999998 51.79999999999999 140.6 52.89999999999999 143.39999999999998 54.19999999999999 L 143.39999999999998 67.69999999999999 C 136.59999999999997 63.19999999999999 127.89999999999998 60.89999999999999 117.49999999999997 60.89999999999999 C 111.19999999999997 60.89999999999999 105.59999999999997 62.39999999999999 100.59999999999997 65.39999999999999 C 95.59999999999997 68.39999999999999 91.69999999999996 72.6 88.89999999999996 77.99999999999999 C 86.09999999999997 83.39999999999999 84.69999999999996 89.49999999999999 84.69999999999996 96.19999999999999 C 84.69999999999996 106.99999999999999 87.49999999999996 115.39999999999999 93.09999999999997 121.6 C 98.69999999999996 127.8 106.39999999999996 130.9 116.29999999999997 130.9 C 122.59999999999997 130.9 128.09999999999997 129.6 132.89999999999998 127.10000000000001 L 132.89999999999998 104 L 114 104 L 114 93 L 145.8 93 L 145.8 134.6 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 431.35 543.35)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-188.35, -108.8)" d="M 216.9 112.2 L 172.5 112.2 C 172.7 118.7 174.6 123.60000000000001 178.1 127.10000000000001 C 181.6 130.60000000000002 186.2 132.3 192 132.3 C 199.6 132.3 206.3 130.10000000000002 212.1 125.70000000000002 L 212.1 136.60000000000002 C 209.6 138.40000000000003 206.4 139.70000000000002 202.5 140.8 C 198.6 141.8 194.6 142.4 190.4 142.4 C 180.70000000000002 142.4 173.20000000000002 139.5 167.8 133.70000000000002 C 162.5 127.90000000000002 159.8 119.80000000000001 159.8 109.30000000000001 C 159.8 102.80000000000001 161.10000000000002 97.00000000000001 163.70000000000002 91.80000000000001 C 166.3 86.60000000000001 169.9 82.60000000000001 174.60000000000002 79.60000000000001 C 179.20000000000002 76.7 184.40000000000003 75.2 190.10000000000002 75.2 C 198.40000000000003 75.2 204.90000000000003 77.9 209.70000000000002 83.3 C 214.50000000000003 88.7 216.9 96.2 216.9 105.9 L 216.9 112.2 z M 204.5 102.4 C 204.5 96.9 203.2 92.60000000000001 200.6 89.7 C 198 86.8 194.4 85.3 189.79999999999998 85.3 C 185.49999999999997 85.3 181.89999999999998 86.89999999999999 178.7 90 C 175.6 93.1 173.5 97.3 172.7 102.5 L 204.5 102.5 z" stroke-linecap="round" />
+</g>
+<g transform="matrix(1.64 0 0 1.64 521.84 528.94)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-243.6, -100)" d="M 263 140.1 C 261.9 140.79999999999998 260.3 141.29999999999998 258.2 141.7 C 256.09999999999997 142.1 254.29999999999998 142.29999999999998 252.7 142.29999999999998 C 240.89999999999998 142.29999999999998 234.89999999999998 135.79999999999998 234.89999999999998 122.69999999999999 L 234.89999999999998 86.9 L 224.09999999999997 86.9 L 224.09999999999997 76.8 L 234.89999999999998 76.8 L 234.89999999999998 61.6 L 247.2 57.7 L 247.2 76.80000000000001 L 263 76.80000000000001 L 263 87.00000000000001 L 247.2 87.00000000000001 L 247.2 120.60000000000002 C 247.2 124.90000000000002 247.89999999999998 127.80000000000003 249.29999999999998 129.50000000000003 C 250.7 131.20000000000002 253.1 132.10000000000002 256.59999999999997 132.10000000000002 C 258.99999999999994 132.10000000000002 261.09999999999997 131.40000000000003 263.09999999999997 130.10000000000002 L 263.09999999999997 140.1 z" stroke-linecap="round" />
+</g>
+</svg>
